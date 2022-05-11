@@ -1,3 +1,54 @@
+## Using docker-compose (recommended)
+
+    version: '3'
+
+    services:
+        # Koillection
+        koillection:
+            image: koillection/koillection
+            container_name: koillection
+            restart: unless-stopped
+            ports:
+                - 80:80
+            environment:
+                - DB_DRIVER=pdo_pgsql (or pdo_mysql)
+                - DB_NAME=koillection
+                - DB_HOST=db
+                - DB_PORT=5432 (3306 for mysql)
+                - DB_USER=root
+                - DB_PASSWORD=root
+                - DB_VERSION=12.2
+                - PHP_TZ=Europe/Paris
+                - HTTPS_ENABLED=1 (1 or 0)
+            depends_on:
+                - db
+            volumes:
+                - ./docker/volumes/koillection/conf:/conf
+                - ./docker/volumes/koillection/uploads:/uploads
+
+        # Database : choose one of the following
+        db:
+            image: postgres:latest
+            container_name: db
+            restart: unless-stopped
+            environment:
+                - POSTGRES_DB=koillection
+                - POSTGRES_USER=root
+                - POSTGRES_PASSWORD=root
+            volumes:
+                - "./volumes/postgresql:/var/lib/postgresql/data"
+
+        db:
+            image: mysql:latest
+            container_name: db       
+            restart: unless-stopped 
+            environment:
+                - MYSQL_ROOT_PASSWORD=root
+                - MYSQL_DATABASE=koillection
+                - MYSQL_USER=root
+            volumes:
+                - "./docker/volumes/mysql:/var/lib/mysql"
+
 ## Using git or an archive file
 
 1. `git clone` the repository or download and unzip the project archive
@@ -19,6 +70,3 @@
 7. Configure a vhost (you can find an example for nginx in `docs` folder)
 8. Generate assets : `cd assets/ && yarn install && yarn build && cd ..`
 9. (Optional) Copy the values contained in `docs/php.ini` in your own `php.ini`. Not mandatory but can improve performance greatly
-
-## Using Docker
-* https://github.com/koillection/koillection-docker ->  Comes with PHP FPM and nginx, based on the last release of Koillection.
