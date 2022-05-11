@@ -1,1 +1,0 @@
-If you encounter an error you can find logs in the `var/logs/prod.log` file.
