@@ -1,5 +1,3 @@
-# Installation
-
 ## Using git or an archive file
 
 1. `git clone` the repository or download and unzip the project archive
