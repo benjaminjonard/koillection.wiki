@@ -1,0 +1,17 @@
+Koillection is a collection manager created to keep track of physical (mostly) collections of any kind like books, DVDs, stamps, games...
+It works like a directory/file system; you can any number of collections and then add as many item as needed inside them.
+
+As Koillection is meant to be used for any kind of collections, it doesn't support automatic download of metadata. But it offer the possibility to add your own metadata manually if necessary
+
+# Features
+- Collections and items management (create, edit, delete)
+- Metadata can be added to items (texts, images etc...)
+- Items can be tagged so you can group items across your different collections
+- Basic sharing features 
+- Wishlist management
+- Keep track of loaned items
+- Multi user support
+- Dark mode
+- English and French available
+- PWA compatible
+- Supports Mysql and PostgreSQL
