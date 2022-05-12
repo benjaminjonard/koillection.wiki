@@ -1,5 +1,3 @@
-## Visibility
-
 Visibility defines if other people can see your collection or not.
 There is 3 level of visibility, from the least restrictive to the most:
 
