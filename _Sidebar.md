@@ -4,6 +4,7 @@
 * Usage
     * [First connection](https://github.com/koillection/koillection/wiki/First-connection)
     * [Collections](https://github.com/koillection/koillection/wiki/Collections)
+    * [Templates](https://github.com/koillection/koillection/wiki/Templates)
     * [Fields](https://github.com/koillection/koillection/wiki/Fields)
     * [Visibility](https://github.com/koillection/koillection/wiki/Visibility) 
 * [FAQ](https://github.com/koillection/koillection/wiki/FAQ)
