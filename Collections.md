@@ -19,13 +19,13 @@ The form to add a new collection looks like this:
 
 1. The thumbnail for you collection. Can be left empty.
 2. Its name
-3. Choose if other users can see your collection (see [Visibility section](https://github.com/koillection/koillection/wiki/Usage#Visibility))
+3. Choose if other users can see your collection (see [Visibility page](https://github.com/koillection/koillection/wiki/Usage#Visibility))
 4. Give a custom name to the nested collections section (defaults to `Sub-collections`)
 5. Give a custom name to the items section (defaults to `Items`)
 6. If your collection is nested into another one
 7. Section to add custom fields (metadata) to your collection
-8. Apply a template (see [Template section](https://github.com/koillection/koillection/wiki/Templates))
-9. Add a custom field (see [Fields section](https://github.com/koillection/koillection/wiki/Fields))
+8. Apply a template (see [Templates page](https://github.com/koillection/koillection/wiki/Templates))
+9. Add a custom field (see [Fields page](https://github.com/koillection/koillection/wiki/Fields))
 
 Here is an example of a filled form:
 <p align="center">
