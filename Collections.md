@@ -1,13 +1,21 @@
 ## Actions
 <p align="center">
     <img src="https://user-images.githubusercontent.com/20560781/168021432-3f723044-13c9-48fd-9564-259fb81f32f6.png">  
+    <img width="500px" src="https://user-images.githubusercontent.com/20560781/168037023-c310665f-d708-46fb-96a6-71eeadb4bec3.png">
 </p>
 
 1. Click here to create a new collection. A collection contains items and can have nested collections.
 2. Click here to generate a link to this page if you wish to share it (only applicable if the page has public or internal visibility)
-3. Show the visibility of the page (see [Visibility section](https://github.com/koillection/koillection/wiki/Visibility))
+3. Show the visibility of the page (see [Visibility page](https://github.com/koillection/koillection/wiki/Visibility))
 4. The total number of items in this collection, including nested collections items.
 5. The total number of nested collections in this collection.
+
+6. Add a new item to the collection (see [Items page](https://github.com/koillection/koillection/wiki/Items))
+7. Edit the collection
+8. Delete the collection (:warning: This will remove all items and nested collections contained inside the collection)
+9. Apply tags to all collection items  (see [Tags page](https://github.com/koillection/koillection/wiki/Tags))
+10. See modification history concerning this collection
+11. Display all items inside the collection and its nested collections on the same page
 
 ## Create a new Collection
 
@@ -34,5 +42,5 @@ Here is an example of a filled form:
  
 And the final result (after adding some items):
 <p align="center">
-<img width="1000px" src="https://user-images.githubusercontent.com/20560781/168026345-40d541d0-1598-4399-815c-903a55140c10.png">
+<img width="1000px" src="https://user-images.githubusercontent.com/20560781/168036408-2abf662c-de91-468b-bb12-932fd39ad96a.png">
 </p>
