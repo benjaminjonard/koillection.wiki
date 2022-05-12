@@ -50,6 +50,24 @@
                 - "./docker/volumes/mysql:/var/lib/mysql"
 
 ## Using git or an archive file
+###Requirements
+
+1. PHP
+
+    | Koillection | PHP version | Maintained                |
+    |-------------| ----------- | ---------                 |
+    | 1.3.x       | 8.1         | :heavy_check_mark:        | 
+    | 1.2.x       | 8.0         | :x:                       |
+    | 1.1.x       | 7.4         | :x:                       |
+    | 1.0.x       | 7.2         | :x:                       |
+
+2. Make sure you have the following PHP extensions installed:
+    - `ctype`, `fileinfo`, `gd`, `iconv`, `intl`, `json`, `apcu`
+3. A webserver such as `Apache2` or `nginx` 
+4. A `Postgresql` or `Mysql` (version 8 or superior) database
+5. Yarn
+
+### Installation
 
 1. `git clone` the repository or download and unzip the project archive
 2. Create a `.env.local` file and copy the content of `.env` in it
