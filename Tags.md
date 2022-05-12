@@ -14,7 +14,7 @@ For example if you have a collection of movies, you can tag them with the name o
 3. Show the visibility of the page (see [Visibility page](https://github.com/koillection/koillection/wiki/Visibility))
 4. Total number of tags available
 
-Example of a tags list:
+## List example
 <p align="center">
     <img width="1000px" src="https://user-images.githubusercontent.com/20560781/168067041-373e2706-d405-4e23-88d3-cf0c1ff3c228.png">
 </p>
@@ -68,3 +68,29 @@ And the final result:
 <p align="center">
     <img width="1000px" src="https://user-images.githubusercontent.com/20560781/168065608-5831f791-5ec2-4d49-becc-28db5dca6120.png">
 </p>
+
+# Tag categories
+## Actions
+
+<p align="center">
+    <img width="400px" src="https://user-images.githubusercontent.com/20560781/168067441-65709630-08c2-4b92-b714-15f9357a1f0a.png">  
+</p>
+
+1. Create a new tag category
+2. Total number of available tag categories
+
+## List example
+<p align="center">
+    <img width="1000px" src="https://user-images.githubusercontent.com/20560781/168068038-10f13aaa-ed00-4009-bf78-c7fc5931e1e2.png">
+</p>
+
+## Create a tag category
+
+<p align="center">
+    <img width="400px" src="https://user-images.githubusercontent.com/20560781/168068222-fdafc965-d92e-4608-aa0b-d27562bb1389.png">  
+</p>
+
+1. The name of the category
+2. The color used to visually identified the category
+3. A description
+
