@@ -12,3 +12,4 @@
     * [Visibility](https://github.com/koillection/koillection/wiki/Visibility) 
 * [API](https://github.com/koillection/koillection/wiki/API)
 * [FAQ](https://github.com/koillection/koillection/wiki/FAQ)
+* [Screenshots](https://github.com/koillection/koillection/wiki/Screenshots)
