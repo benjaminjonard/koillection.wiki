@@ -25,8 +25,20 @@ The form to add a new item looks like this:
 5. Add tags to the item (see [Tags page](https://github.com/koillection/koillection/wiki/Tags))
 6. Section to add custom fields (metadata) to your item
 7. Apply a template (see [Templates page](https://github.com/koillection/koillection/wiki/Templates))
-8. Load common fields based on other items names inside the same collection.
+8. Load common fields based on other items fields inside the same collection.
 9. Load fields from the collection the item will be attached to.
 10. Add text fields (see [Fields page](https://github.com/koillection/koillection/wiki/Fields))
 11. Add image fields, they will be displayed alongside the main image (see [Fields page](https://github.com/koillection/koillection/wiki/Fields))
 12. Add related items, a link to those items will appear on the item page.
+
+Here is an example of a filled form:
+
+<p align="center">
+    <img width="500px" src="https://user-images.githubusercontent.com/20560781/168044315-ee88a678-cd32-414a-8486-a5175f82bd08.png">
+</p>
+
+And the final result
+
+<p align="center">
+    <img width="1000px" src="https://user-images.githubusercontent.com/20560781/168044670-6653669e-4bb7-45fc-8b24-9747c6816c7c.png">
+</p>
