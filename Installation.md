@@ -50,7 +50,7 @@
                 - "./docker/volumes/mysql:/var/lib/mysql"
 
 ## Using git or an archive file
-###Requirements
+### Requirements
 
 1. PHP
 
