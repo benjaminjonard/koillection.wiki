@@ -1,7 +1,7 @@
 ## Actions
 <p align="center">
-    <img src="https://user-images.githubusercontent.com/20560781/168021432-3f723044-13c9-48fd-9564-259fb81f32f6.png">  
-    <img width="500px" src="https://user-images.githubusercontent.com/20560781/168037023-c310665f-d708-46fb-96a6-71eeadb4bec3.png">
+    <img width="400px" src="https://user-images.githubusercontent.com/20560781/168021432-3f723044-13c9-48fd-9564-259fb81f32f6.png">  
+    <img width="400px" src="https://user-images.githubusercontent.com/20560781/168037023-c310665f-d708-46fb-96a6-71eeadb4bec3.png">
 </p>
 
 1. Click here to create a new collection. A collection contains items and can have nested collections.
