@@ -17,3 +17,4 @@ As Koillection is meant to be used for any kind of collections, it doesn't suppo
 - English and French available
 - PWA compatible
 - Supports Mysql and PostgreSQL
+- REST API
