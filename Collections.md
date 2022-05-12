@@ -5,17 +5,17 @@
 </p>
 
 1. Click here to create a new collection. A collection contains items and can have nested collections.
-2. Click here to generate a link to this page if you wish to share it (only applicable if the page has public or internal visibility)
-3. Show the visibility of the page (see [Visibility page](https://github.com/koillection/koillection/wiki/Visibility))
+2. Click here to generate a link to this page if you wish to share it (see [Visibility page](https://github.com/koillection/koillection/wiki/Visibility))
+3. Show the visibility of the collection (see [Visibility page](https://github.com/koillection/koillection/wiki/Visibility))
 4. The total number of items in this collection, including nested collections items.
 5. The total number of nested collections in this collection.
 
 6. Add a new item to the collection (see [Items page](https://github.com/koillection/koillection/wiki/Items))
-7. Edit the collection
+7. Edit the collection.
 8. Delete the collection (:warning: This will remove all items and nested collections contained inside the collection)
 9. Apply tags to all collection items  (see [Tags page](https://github.com/koillection/koillection/wiki/Tags))
-10. See modification history concerning this collection
-11. Display all items inside the collection and its nested collections on the same page
+10. See modification history concerning this collection.
+11. Display all items inside the collection and its nested collections on the same page.
 
 ## Create a new Collection
 
