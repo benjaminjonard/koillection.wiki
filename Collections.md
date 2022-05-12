@@ -25,7 +25,7 @@ The form to add a new collection looks like this:
     <img width="500px" src="https://user-images.githubusercontent.com/20560781/168024137-cddb128b-b9bb-4b1c-88c5-4a8fc7224132.png">
 </p>
 
-1. The thumbnail for you collection. Can be left empty.
+1. The thumbnail for your collection. Can be left empty.
 2. Its name
 3. Choose if other users can see your collection (see [Visibility page](https://github.com/koillection/koillection/wiki/Usage#Visibility))
 4. Give a custom name to the nested collections section (defaults to `Sub-collections`)
