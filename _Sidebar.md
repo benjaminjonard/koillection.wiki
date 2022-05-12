@@ -4,6 +4,7 @@
 * [Configuration](https://github.com/koillection/koillection/wiki/Configuration)
 * [Usage](https://github.com/koillection/koillection/wiki/Usage)
     * [First connection](https://github.com/koillection/koillection/wiki/First-connection)
+    * [Settings](https://github.com/koillection/koillection/wiki/Settings)
     * [Collections](https://github.com/koillection/koillection/wiki/Collections)
     * [Items](https://github.com/koillection/koillection/wiki/Items)
     * [Tags](https://github.com/koillection/koillection/wiki/Tags)
