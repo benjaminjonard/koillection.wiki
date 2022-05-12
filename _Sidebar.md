@@ -1,0 +1,6 @@
+* [Home](https://github.com/koillection/koillection/wiki)
+* [Installation](https://github.com/koillection/koillection/wiki/Installation)
+* [Configuration](https://github.com/koillection/koillection/wiki/Configuration)
+* [Usage](https://github.com/koillection/koillection/wiki/Usage)
+    * [Usage](https://github.com/koillection/koillection/wiki/Usage)
+* [FAQ](https://github.com/koillection/koillection/wiki/FAQ)
