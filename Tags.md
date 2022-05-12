@@ -2,6 +2,26 @@ Tags are used are used to group items that share some properties across collecti
 
 For example if you have a collection of movies, you can tag them with the name of the actors and then find all movies that have a specific actor.
 
+# Tags list
+## Actions
+<p align="center">
+    <img width="400px" src="https://user-images.githubusercontent.com/20560781/168066383-ff0c4616-e9c9-4828-b35c-9e728521b65e.png">  
+</p>
+
+
+1. Manage tag categories
+2. Click here to generate a link to this page if you wish to share it (see [Visibility page](https://github.com/koillection/koillection/wiki/Visibility))
+3. Show the visibility of the page (see [Visibility page](https://github.com/koillection/koillection/wiki/Visibility))
+4. Total number of tags available
+
+Example of a tags list:
+<p align="center">
+    <img width="1000px" src="https://user-images.githubusercontent.com/20560781/168067041-373e2706-d405-4e23-88d3-cf0c1ff3c228.png">
+</p>
+
+The "Delete unused tags" will remove tags that have 0 items linked to them.
+
+# Individual tag
 ## Actions
 <p align="center">
     <img width="400px" src="https://user-images.githubusercontent.com/20560781/168063566-2ebdf657-5a39-4391-9203-a9519c8f6818.png">  
