@@ -5,7 +5,7 @@
 
 1. Click here to create a new collection. A collection contains items and can have nested collections.
 2. Click here to generate a link to this page if you wish to share it (only applicable if the page has public or internal visibility)
-3. Show the visibility of the page (see [Visibility section](https://github.com/koillection/koillection/wiki/Usage#Visibility))
+3. Show the visibility of the page (see [Visibility section](https://github.com/koillection/koillection/wiki/Visibility))
 4. The total number of items in this collection, including nested collections items.
 5. The total number of nested collections in this collection.
 
@@ -24,8 +24,8 @@ The form to add a new collection looks like this:
 5. Give a custom name to the items section (defaults to `Items`)
 6. If your collection is nested into another one
 7. Section to add custom fields (metadata) to your collection
-8. Apply a template (see [Template section](https://github.com/koillection/koillection/wiki/Usage#Templates))
-9. Add a custom field (see [Fields section](https://github.com/koillection/koillection/wiki/Usage#Fields))
+8. Apply a template (see [Template section](https://github.com/koillection/koillection/wiki/Templates))
+9. Add a custom field (see [Fields section](https://github.com/koillection/koillection/wiki/Fields))
 
 Here is an example of a filled form:
 <p align="center">
