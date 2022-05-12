@@ -10,4 +10,5 @@
     * [Templates](https://github.com/koillection/koillection/wiki/Templates)
     * [Fields](https://github.com/koillection/koillection/wiki/Fields)
     * [Visibility](https://github.com/koillection/koillection/wiki/Visibility) 
+* [API](https://github.com/koillection/koillection/wiki/API)
 * [FAQ](https://github.com/koillection/koillection/wiki/FAQ)
