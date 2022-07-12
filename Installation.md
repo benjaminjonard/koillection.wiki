@@ -27,7 +27,7 @@
                 - ./docker/volumes/koillection/uploads:/uploads
 
         # Database : choose one of the following
-        # WARNING : MariaDB is not supported, please see issue here https://github.com/koillection/koillection/issues/253
+        # Warning :  MariaDB is not supported, please see issue here https://github.com/koillection/koillection/issues/253
         db:
             image: postgres:latest
             container_name: db
@@ -64,9 +64,9 @@
 
 2. Make sure you have the following PHP extensions installed:
     - `ctype`, `fileinfo`, `gd`, `iconv`, `intl`, `json`, `apcu`
-3. A webserver such as `Apache2` or `nginx` 
-4. A `Postgresql` or `Mysql` (version 8 or superior) database
-5. `Node` 14 or more and `Yarn`
+3. A webserver such as Apache2 or nginx 
+4. A Postgresql (>= 10) or Mysql (>= 8) database. :warning: MariaDB is not supported, please see issue here [#253](https://github.com/koillection/koillection/issues/253)
+5. Node 14 or more and Yarn
 
 ### Installation
 
