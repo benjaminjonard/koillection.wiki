@@ -27,6 +27,7 @@
                 - ./docker/volumes/koillection/uploads:/uploads
 
         # Database : choose one of the following
+        # WARNING : MariaDB is not supported, please see issue here https://github.com/koillection/koillection/issues/253
         db:
             image: postgres:latest
             container_name: db
