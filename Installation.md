@@ -67,6 +67,7 @@
 3. A webserver such as Apache2 or nginx 
 4. A Postgresql (>= 10) or Mysql (>= 8) database. :warning: MariaDB is not supported, please see issue here [#253](https://github.com/koillection/koillection/issues/253)
 5. Node 14 or more and Yarn
+6. Composer
 
 ### Installation
 
@@ -83,7 +84,7 @@
     - `DB_NAME` -> your database name
     - `DB_VERSION` -> your postgres server version (ex: 10.3)    
     - `PHP_TZ` -> Your timezone (ex: Europe/Paris)
-4. In the project root folder execute `bin/composer install --classmap-authoritative`
+4. In the project root folder execute `composer install --no-dev --classmap-authoritative`
 5. Then `php bin/console doctrine:migrations:migrate`
 6. (Optional) Generate SSH keys for API `php bin/console lexik:jwt:generate-keypair`  (not mandatory if you do not plan on using the API)
 7. Configure a vhost (you can find an example for nginx in `docs` folder)
