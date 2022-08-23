@@ -86,7 +86,8 @@
     - `PHP_TZ` -> Your timezone (ex: Europe/Paris)
 4. In the project root folder execute `composer install --no-dev --classmap-authoritative`
 5. Then `php bin/console doctrine:migrations:migrate`
-6. (Optional) Generate SSH keys for API `php bin/console lexik:jwt:generate-keypair`  (not mandatory if you do not plan on using the API)
-7. Configure a vhost (you can find an example for nginx in `docs` folder)
-8. Generate assets : `cd assets/ && yarn install && yarn build && cd ..`
-9. (Optional) Copy the values contained in `docs/php.ini` in your own `php.ini`. Not mandatory but can improve performance greatly
+6. Dump translations for interface `php bin/console bazinga:js-translation:dump assets/js --format=js`
+7. (Optional) Generate SSH keys for API `php bin/console lexik:jwt:generate-keypair`  (not mandatory if you do not plan on using the API)
+8. Configure a vhost (you can find an example for nginx in `docs` folder)
+9. Generate assets : `cd assets/ && yarn install && yarn build && cd ..`
+10. (Optional) Copy the values contained in `docs/php.ini` in your own `php.ini`. Not mandatory but can improve performance greatly
