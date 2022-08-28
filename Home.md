@@ -14,7 +14,7 @@ As Koillection is meant to be used for any kind of collections, it doesn't suppo
 - Keep track of loaned items
 - Multi user support
 - Dark mode
-- English and French available
+- English, French and Spanish available
 - PWA compatible
 - Supports Mysql and PostgreSQL
 - REST API
