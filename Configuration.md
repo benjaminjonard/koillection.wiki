@@ -4,8 +4,6 @@ For Docker installation, those variables are to be set in your docker-compose.ya
 
 Otherwise, they are to be set in your .env.local file
 
-For more information, check the [Installation section](https://github.com/koillection/koillection/wiki/Installation)
-
 ## Database
 
 | Name        | Description                                                                              |
