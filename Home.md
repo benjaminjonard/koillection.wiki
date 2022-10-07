@@ -16,5 +16,5 @@ As Koillection is meant to be used for any kind of collections, it doesn't suppo
 - Dark mode
 - English, French and Spanish available
 - PWA compatible
-- Supports Mysql and PostgreSQL
+- Supports Mysql, PostgreSQL and MariaDB (since 1.3.15 for MariaDB)
 - REST API
