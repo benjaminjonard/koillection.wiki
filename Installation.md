@@ -1,3 +1,5 @@
+See here https://github.com/koillection/koillection/wiki/Configuration for configuration
+
 ## Using docker-compose (recommended)
 
     version: '3'
