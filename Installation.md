@@ -1,4 +1,4 @@
-See here https://github.com/koillection/koillection/wiki/Configuration for details on the different configuration options available and their values.
+See [Configuration section](https://github.com/koillection/koillection/wiki/Configuration) for details on the different configuration options available and their values.
 
 ## Using docker-compose (recommended)
 
