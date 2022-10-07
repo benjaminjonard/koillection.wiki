@@ -8,15 +8,15 @@ For more information, check the [Installation section](https://github.com/koille
 
 ## Database
 
-| Name        | Description                                                                   |
-|-------------|-------------------------------------------------------------------------------|
-| DB_DRIVER   | Your database driver (`pdo_mysql` if using Mysql, `pdo_pgsql` for Postgresql) |
-| DB_USER     | Your database user                                                            |
-| DB_PASSWORD | Your database password                                                        |
-| DB_HOST     | Your database address (ex: 127.0.0.1 or localhost)                            |
-| DB_PORT     | Your database port (5432 by default for postgresl, 3306 for mysql)            |
-| DB_NAME     | Your database name                                                            |
-| DB_VERSION  | Your database server version (ex: 10.3)                                       |
+| Name        | Description                                                                              |
+|-------------|------------------------------------------------------------------------------------------|
+| DB_DRIVER   | Your database driver (`pdo_mysql` if using Mysql or MariaDB, `pdo_pgsql` for Postgresql) |
+| DB_USER     | Your database user                                                                       |
+| DB_PASSWORD | Your database password                                                                   |
+| DB_HOST     | Your database address (ex: 127.0.0.1 or localhost)                                       |
+| DB_PORT     | Your database port (5432 by default for Postgresl, 3306 for Mysql and MariaDB)           |
+| DB_NAME     | Your database name                                                                       |
+| DB_VERSION  | Your database server version (ex: 10.3)                                                  |
 
 ## Misc
 | Name      | Description                                  | Possible values                                     |
