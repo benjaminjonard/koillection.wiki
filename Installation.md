@@ -1,5 +1,7 @@
 See [Configuration section](https://github.com/koillection/koillection/wiki/Configuration) for details on the different configuration options available and their values.
 
+For environment variables, you can either use a .env file or the environment entry in docker-compose
+
 ## Using docker-compose (recommended)
 
     version: '3'
@@ -12,6 +14,8 @@ See [Configuration section](https://github.com/koillection/koillection/wiki/Conf
             restart: unless-stopped
             ports:
                 - 80:80
+            #env_file:
+            #    - .env
             environment:
                 - DB_DRIVER=pdo_pgsql (or pdo_mysql)
                 - DB_NAME=koillection
