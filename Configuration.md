@@ -17,10 +17,11 @@ Otherwise, they are to be set in your .env.local file
 | DB_VERSION  | Your database server version (ex: 10.3)                                                  |
 
 ## Misc
-| Name      | Description                                  | Possible values                                     |
-|-----------|----------------------------------------------|-----------------------------------------------------|
-| APP_ENV   | Symfony environment, `prod` by default       | `prod` or `dev`                                     |
-| APP_DEBUG | Activate Symfony debug mode, `0` by default  | `0` or `1`                                          |                                 
+| Name              | Description                                  | Possible values                                        |
+|-------------------|----------------------------------------------|--------------------------------------------------------|
+| APP_ENV           | Symfony environment, `prod` by default       | `prod` or `dev`                                        |
+| APP_DEBUG         | Activate Symfony debug mode, `0` by default  | `0` or `1`                                             |    
+| CORS_ALLOW_ORIGIN | Urls allowed to call the REST API, change this only if you are using the API from another domain name |                                                     |                              
 
 ## For Docker installation only
 
