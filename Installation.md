@@ -88,6 +88,7 @@ JWT_PUBLIC_KEY=%kernel.project_dir%/config/jwt/public.pem
 #                                                DATABASE
 ########################################################################################################
 
+DB_DRIVER=pdo_pgsql
 DB_NAME=koillection
 DB_HOST=db
 DB_PORT=5432
