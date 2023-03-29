@@ -1,9 +1,9 @@
 See [Configuration section](https://github.com/koillection/koillection/wiki/Configuration) for details on the different configuration options available and their values.
 
-For environment variables, you can either use a .env file or the environment entry in docker-compose
-
 ## Using docker-compose (recommended)
+#### Step 1 -> Create a `docker-compose.yml` file
 
+```
     version: '3'
 
     services:
@@ -14,18 +14,8 @@ For environment variables, you can either use a .env file or the environment ent
             restart: unless-stopped
             ports:
                 - 80:80
-            #env_file:
-            #    - .env
-            environment:
-                - DB_DRIVER=pdo_pgsql
-                - DB_NAME=koillection
-                - DB_HOST=db
-                - DB_PORT=5432
-                - DB_USER=root
-                - DB_PASSWORD=root
-                - DB_VERSION=15
-                - PHP_TZ=Europe/Paris
-                - HTTPS_ENABLED=1
+            env_file:
+                - .env
             depends_on:
                 - db
             volumes:
@@ -34,7 +24,7 @@ For environment variables, you can either use a .env file or the environment ent
 
         # Database : choose one of the following
         db:
-            image: postgres:latest
+            image: postgres:15
             container_name: db
             restart: unless-stopped
             environment:
@@ -54,6 +44,64 @@ For environment variables, you can either use a .env file or the environment ent
         #        - MYSQL_USER=root
         #    volumes:
         #        - "./docker/volumes/mysql:/var/lib/mysql"
+```
+
+####  Step 2 -> Create a `.env` file
+
+```
+########################################################################################################
+#                                                WEB
+#
+# APP_DEBUG=1 displays detailed error message
+#
+# APP_SECRET is a random string used for security, you can use for example openssl rand -base64 21
+# APP_SECRET is automatically generated when using Docker
+#
+# PHP_TZ, see possible values here https://www.w3schools.com/php/php_ref_timezones.asp
+########################################################################################################
+
+APP_DEBUG=0
+APP_ENV=prod
+#APP_SECRET=
+
+HTTPS_ENABLED=1
+UPLOAD_MAX_FILESIZE=20M
+PHP_MEMORY_LIMIT=512M
+PHP_TZ=Europe/Paris
+
+
+########################################################################################################
+#                                                API
+#
+#
+# JWT_PASSPHRASE is a random string used for security, you can use for example openssl rand -base64 21
+# JWT_PASSPHRASE is automatically generated when using Docker
+########################################################################################################
+
+CORS_ALLOW_ORIGIN='^https?://(localhost|127\.0\.0\.1)(:[0-9]+)?$'
+JWT_SECRET_KEY=%kernel.project_dir%/config/jwt/private.pem
+JWT_PUBLIC_KEY=%kernel.project_dir%/config/jwt/public.pem
+#JWT_PASSPHRASE=
+
+########################################################################################################
+#                                                DATABASE
+########################################################################################################
+
+DB_NAME=koillection
+DB_HOST=db
+DB_PORT=5432
+DB_USER=root
+DB_PASSWORD=root
+DB_VERSION=15
+
+```
+
+####  Step 3 -> Review both files and update values if required
+
+####  Step 4 -> Start Koillection
+`docker-compose up -d`
+
+
 
 ## Using git or an archive file
 ### Requirements
