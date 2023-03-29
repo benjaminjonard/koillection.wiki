@@ -44,16 +44,16 @@ For environment variables, you can either use a .env file or the environment ent
             volumes:
                 - "./volumes/postgresql:/var/lib/postgresql/data"
 
-        db:
-            image: mysql:latest
-            container_name: db       
-            restart: unless-stopped 
-            environment:
-                - MYSQL_ROOT_PASSWORD=root
-                - MYSQL_DATABASE=koillection
-                - MYSQL_USER=root
-            volumes:
-                - "./docker/volumes/mysql:/var/lib/mysql"
+        #db:
+        #    image: mysql:latest
+        #    container_name: db       
+        #    restart: unless-stopped 
+        #    environment:
+        #        - MYSQL_ROOT_PASSWORD=root
+        #        - MYSQL_DATABASE=koillection
+        #        - MYSQL_USER=root
+        #    volumes:
+        #        - "./docker/volumes/mysql:/var/lib/mysql"
 
 ## Using git or an archive file
 ### Requirements
