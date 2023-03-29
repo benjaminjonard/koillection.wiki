@@ -23,7 +23,7 @@ For environment variables, you can either use a .env file or the environment ent
                 - DB_PORT=5432 (3306 for mysql)
                 - DB_USER=root
                 - DB_PASSWORD=root
-                - DB_VERSION=12.2
+                - DB_VERSION=15
                 - PHP_TZ=Europe/Paris
                 - HTTPS_ENABLED=1 (1 or 0)
             depends_on:
