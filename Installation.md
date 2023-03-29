@@ -4,45 +4,47 @@ See [Configuration section](https://github.com/koillection/koillection/wiki/Conf
 #### Step 1 -> Create a `docker-compose.yml` file
 
 ```
-    version: '3'
+version: '3'
 
-    services:
-        # Koillection
-        koillection:
-            image: koillection/koillection
-            container_name: koillection
-            restart: unless-stopped
-            ports:
-                - 80:80
-            env_file:
-                - .env
-            depends_on:
-                - db
-            volumes:
-                - ./docker/volumes/koillection/uploads:/uploads
+services:
+    # Koillection
+    koillection:
+        image: koillection/koillection
+        container_name: koillection
+        restart: unless-stopped
+        ports:
+            - 80:80
+        env_file:
+            - .env
+        depends_on:
+            - db
+        volumes:
+            - ./docker/volumes/koillection/uploads:/uploads
 
-        # Database : choose one of the following
-        db:
-            image: postgres:15
-            container_name: db
-            restart: unless-stopped
-            environment:
-                - POSTGRES_DB=koillection
-                - POSTGRES_USER=root
-                - POSTGRES_PASSWORD=root
-            volumes:
-                - "./volumes/postgresql:/var/lib/postgresql/data"
+    # Database : choose one of the following
+    db:
+        image: postgres:15
+        container_name: db
+        restart: unless-stopped
+        env_file:
+            - .env
+        environment:
+            - POSTGRES_DB=${DB_NAME}
+            - POSTGRES_USER=${DB_USER}
+            - POSTGRES_PASSWORD=${DB_PASSWORD}
+        volumes:
+            - "./volumes/postgresql:/var/lib/postgresql/data"
 
-        #db:
-        #    image: mysql:latest
-        #    container_name: db       
-        #    restart: unless-stopped 
-        #    environment:
-        #        - MYSQL_ROOT_PASSWORD=root
-        #        - MYSQL_DATABASE=koillection
-        #        - MYSQL_USER=root
-        #    volumes:
-        #        - "./docker/volumes/mysql:/var/lib/mysql"
+    #db:
+    #    image: mysql:latest
+    #    container_name: db       
+    #    restart: unless-stopped 
+    #    environment:
+    #        - MYSQL_ROOT_PASSWORD=root
+    #        - MYSQL_DATABASE=koillection
+    #        - MYSQL_USER=root
+    #    volumes:
+    #        - "./docker/volumes/mysql:/var/lib/mysql"
 ```
 
 ####  Step 2 -> Create a `.env` file
