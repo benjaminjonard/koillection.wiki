@@ -17,15 +17,15 @@ For environment variables, you can either use a .env file or the environment ent
             #env_file:
             #    - .env
             environment:
-                - DB_DRIVER=pdo_pgsql (or pdo_mysql)
+                - DB_DRIVER=pdo_pgsql
                 - DB_NAME=koillection
                 - DB_HOST=db
-                - DB_PORT=5432 (3306 for mysql)
+                - DB_PORT=5432
                 - DB_USER=root
                 - DB_PASSWORD=root
                 - DB_VERSION=15
                 - PHP_TZ=Europe/Paris
-                - HTTPS_ENABLED=1 (1 or 0)
+                - HTTPS_ENABLED=1
             depends_on:
                 - db
             volumes:
