@@ -19,7 +19,7 @@ services:
         depends_on:
             - db
         volumes:
-            - ./docker/volumes/koillection/uploads:/uploads
+            - ./volumes/koillection/uploads:/uploads
 
     # Database : choose one of the following
     db:
