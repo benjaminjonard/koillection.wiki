@@ -120,7 +120,7 @@ DB_VERSION=15
 2. Make sure you have the following PHP extensions installed:
     - `ctype`, `fileinfo`, `gd`, `iconv`, `intl`, `json`, `apcu`
 3. A webserver such as Apache2 or nginx 
-4. A Postgresql (>= 10) or Mysql (>= 8) database. :warning: MariaDB is not supported, please see issue here [#253](https://github.com/koillection/koillection/issues/253)
+4. A Postgresql (>= 10), Mysql (>= 8) or MariaDb database.
 5. Node 14 or more and Yarn
 6. Composer
 
