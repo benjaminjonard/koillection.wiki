@@ -40,9 +40,8 @@ services:
     #    container_name: db       
     #    restart: unless-stopped 
     #    environment:
-    #        - MYSQL_ROOT_PASSWORD=root
-    #        - MYSQL_DATABASE=koillection
-    #        - MYSQL_USER=root
+    #        - MYSQL_DATABASE=${DB_NAME}
+    #        - MYSQL_ROOT_PASSWORD=${DB_PASSWORD}
     #    volumes:
     #        - "./docker/volumes/mysql:/var/lib/mysql"
 ```
