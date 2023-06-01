@@ -111,7 +111,8 @@ DB_VERSION=15
 
     | Koillection | PHP version | Maintained                |
     |-------------| ----------- | ---------                 |
-    | 1.3.x       | 8.1         | :heavy_check_mark:        | 
+    | 1.4.x       | 8.2         | :heavy_check_mark:        |
+    | 1.3.x       | 8.1         | :x:        | 
     | 1.2.x       | 8.0         | :x:                       |
     | 1.1.x       | 7.4         | :x:                       |
     | 1.0.x       | 7.2         | :x:                       |
