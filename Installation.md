@@ -143,6 +143,6 @@ DB_VERSION=15
 5. Then `php bin/console doctrine:migrations:migrate`
 6. Dump translations for interface `php bin/console app:translations:dump`
 7. (Optional) Generate SSH keys for API `php bin/console lexik:jwt:generate-keypair`  (not mandatory if you do not plan on using the API)
-8. Configure a vhost (docker/default.conf)
+8. Configure a vhost (an example can be found in docker/default.conf)
 9. Generate assets : `cd assets/ && yarn install && yarn build && cd ..`
 10. (Optional) Copy the values contained in `docker/php.ini` in your own `php.ini`. Not mandatory but can improve performance greatly
