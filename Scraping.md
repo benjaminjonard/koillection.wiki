@@ -1,5 +1,3 @@
-# Scraping
-
 WIP, will be available in release 1.4.9
 
 Page under construction
