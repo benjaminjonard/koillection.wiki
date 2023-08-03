@@ -43,6 +43,7 @@ Three types of data fields are supported for now :
 ## Usage example
 
 On the Item or Collection create form, click on the scrap button. Choose the scraper you want to use and the URL to be scrapped.
+
 Alternatively, you can upload an HTML if the URL isn't publicly accessible.
 
 
