@@ -3,7 +3,7 @@ WIP, will be available in release 1.4.9
 Page under construction
 
 A scraper builder is being implemented. For now it only provides some basic feature but it should still cover most usage.
-The scraper support HTML only (XML should work too, but require more tests), JSON scraping will come later for APIs.
+The scraper support HTML only (XML should work too, but require more tests). JSON scraping will come later for APIs once the HTML scraper is stable.
 
 Keep in mind that this feature is experimental.
 
