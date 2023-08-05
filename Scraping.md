@@ -1,5 +1,3 @@
-WIP, will be available in release 1.4.9
-
 Page under construction
 
 A scraper builder is being implemented. For now it only provides some basic feature but it should still cover most usage.
