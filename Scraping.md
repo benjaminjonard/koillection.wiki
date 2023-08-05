@@ -5,7 +5,7 @@ Page under construction
 A scraper builder is being implemented. For now it only provides some basic feature but it should still cover most usage.
 The scraper support HTML only (XML should work too, but require more tests). JSON scraping will come later for APIs once the HTML scraper is stable.
 
-Keep in mind that this feature is experimental.
+:warning: Keep in mind that this feature is experimental, some bugs are expected.
 
 ## How to use the scraper builder 
 The syntax used is based on xPath, you can find a tutorial here for exemple: https://www.w3schools.com/xml/xpath_intro.asp.
