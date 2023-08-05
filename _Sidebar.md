@@ -13,6 +13,7 @@
     * [Fields](https://github.com/koillection/koillection/wiki/Fields)
     * [Loans](https://github.com/koillection/koillection/wiki/Loans)
     * [Visibility](https://github.com/koillection/koillection/wiki/Visibility) 
+    * [Scraping](https://github.com/koillection/koillection/wiki/Scraping) 
 * [API](https://github.com/koillection/koillection/wiki/API)
 * [FAQ](https://github.com/koillection/koillection/wiki/FAQ)
 * [Screenshots](https://github.com/koillection/koillection/wiki/Screenshots)
