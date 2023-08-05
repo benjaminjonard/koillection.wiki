@@ -14,11 +14,13 @@ I would recommend using a browser extension like [Try xPath](https://addons.mozi
 
 Here is an example for Discogs
 
-![Firefox_Screenshot_2023-07-27T09-20-47 677Z](https://github.com/benjaminjonard/koillection/assets/20560781/52c75b70-f814-4207-b821-3db218d77096)
+![Firefox_Screenshot_2023-08-05T12-51-42 033Z](https://github.com/benjaminjonard/koillection/assets/20560781/a6cbb27f-e946-4071-86a3-455fda4a2101)
+
 
 1. xPath for the item name.
-2. xPath for the image src, must be an URL (the image will be downloaded from that url on item submit).
-3. xPaths for additionnal data
+2. URL pattern this scraper will be used for. Optional, it only speeds up the process by automatically selecting the correct scraper based on the provided URL.
+3. xPath for the image src, must be an URL (the image will be downloaded from that URL on item submit).
+4. xPaths for additionnal data
 
 ## Syntax
 
@@ -46,8 +48,7 @@ On the Item or Collection create form, click on the scrap button. Choose the scr
 
 Alternatively, you can upload an HTML file if the URL isn't publicly accessible.
 
-
-![Firefox_Screenshot_2023-07-27T09-31-26 944Z](https://github.com/benjaminjonard/koillection/assets/20560781/29d58f10-992c-43ae-8e29-24e6dadc7000)
+![Firefox_Screenshot_2023-08-05T12-55-29 489Z](https://github.com/benjaminjonard/koillection/assets/20560781/0449c7bd-d4ba-42ff-b558-72442ee8c637)
 
 Using the Discogs exemple from above, here the result :
 
