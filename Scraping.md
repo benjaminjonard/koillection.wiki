@@ -40,7 +40,7 @@ In the example `#//h1/span/a/text()# - #//h1/text()[2]#` will result in somethin
 Three types of data fields are supported for now :
  - Text -> if your xPath matches multiple strings, they will be concatenated using commas
  - List -> each xPath match will create a new list element
- - Country -> will try to match either the full country name or the alpha2 code based on [ISO 3166](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes)
+ - Country -> will try to match either the full country name or the alpha2 and alpha3 code based on [ISO 3166](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes)
 
 ## Usage example
 
