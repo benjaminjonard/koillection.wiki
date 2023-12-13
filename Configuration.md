@@ -32,4 +32,11 @@ Otherwise, they are to be set in your .env.local file
 | HTTPS_ENABLED       | If your instance uses https                  | `0` or `1`                                             |
 
 
+## FrankenPHP
+
+| Name        | Description                  | Remarks                                                       |
+|-------------|------------------------------|---------------------------------------------------------------|
+| FRANKENPHP_CONFIG      | Path to the public/index.php file | Defaults to `worker /app/public/public/index.php` if using docker |
+| FRANKENPHP_SERVER_NAME | Your domain                       | `exemple.com`, `localhost`, `:80`, defaults to `:80` if using docker                           |
+
  
