@@ -2,6 +2,8 @@
 
 See [Configuration section](https://github.com/koillection/koillection/wiki/Configuration) for details on the different configuration options available and their values.
 
+See https://frankenphp.dev/ for more details on FrankenPHP
+
 #### Step 1 -> Create a `docker-compose.yml` file
 
 ```
