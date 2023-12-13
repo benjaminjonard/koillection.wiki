@@ -98,12 +98,11 @@ DB_USER=root
 DB_PASSWORD=root
 DB_VERSION=15
 
-```
 ########################################################################################################
 #                                                FRANKENPHP
 #
 # FRANKENPHP_CONFIG Path to the public/index.php file. Should NOT be changed when using Docker
-# FRANKENPHP_SERVER_NAME Your domain, for exemaple: mysubdomain.exemple.com, localhost, :80. Defaults to :80
+# FRANKENPHP_SERVER_NAME Your domain, for example: mysubdomain.exemple.com, localhost, :80. Defaults to :80
 ########################################################################################################
 
 #FRANKENPHP_CONFIG=
