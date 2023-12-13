@@ -24,7 +24,7 @@ services:
 
     # Database : choose one of the following
     db:
-        image: postgres:15
+        image: postgres:16
         container_name: db
         restart: unless-stopped
         env_file:
@@ -92,9 +92,9 @@ DB_DRIVER=pdo_pgsql
 DB_NAME=koillection
 DB_HOST=db
 DB_PORT=5432
-DB_USER=root
-DB_PASSWORD=root
-DB_VERSION=15
+DB_USER=koillection
+DB_PASSWORD=change_me!
+DB_VERSION=16
 
 ```
 
