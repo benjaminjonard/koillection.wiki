@@ -1,4 +1,7 @@
 ## Using Docker (recommended)
+
+See [Configuration section](https://github.com/koillection/koillection/wiki/Configuration) for details on the different configuration options available and their values.
+
 #### Step 1 -> Create a `docker-compose.yml` file
 
 ```
