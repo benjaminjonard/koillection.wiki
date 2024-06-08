@@ -1,5 +1,7 @@
 ## Using Docker with FrankenPHP (experimental)
 
+**This image can have improved performances, but at the cost of higher memory usage**
+
 See [Configuration section](https://github.com/koillection/koillection/wiki/Configuration) for details on the different configuration options available and their values.
 
 See https://frankenphp.dev/ for more details on FrankenPHP
