@@ -75,3 +75,20 @@ I would recommend using PUT instead of PATCH
 1. No access to admin features
 2. No access to sharing features (you can't see someone else content)
 3. Uploads only work for POST requests
+
+# Example values for Data fields
+
+
+```
+'text, textarea, link -> a string: "Example value"',
+'country -> 2 letters country code: "FR"',
+'date -> Year-Mounth-Day format: "2024-06-10"',
+'rating -> Number between 1 and 10. 1 for half a star, 2 for one star, 3 for one and a half etc...',
+'number -> A number -> "3", "-5", "1.25"',
+'list -> Json string, double quotes are mandatory: ["Value 1","Value 2","Value 3"]',
+'choice-list -> Same as list, but remember to fill choice_list_id' ,
+'checkbox -> "0" or "1"',
+'image, sign -> null, use image upload endpoint to upload the image after creating the datum',
+'file -> null, use file upload endpoint to upload the file after creating the datum',
+'video -> null, use video upload endpoint to upload the video after creating the datum'
+```
