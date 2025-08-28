@@ -14,7 +14,13 @@ Otherwise, they are to be set in your .env.local file
 | DB_HOST     | Your database address        | ex: `127.0.0.1` or `localhost`                                |
 | DB_PORT     | Your database port           | `5432` by default for Postgresl, `3306` for Mysql and MariaDB |
 | DB_NAME     | Your database name           |                                                               |
-| DB_VERSION  | Your database server version | ex: `10.3`                                                    |
+| DB_VERSION  | Your database server version | ex: `10.3`       
+
+## Reverse Proxy                                             
+| Name                | Description                                  | Remarks                                                |
+|---------------------|----------------------------------------------|--------------------------------------------------------|
+| SYMFONY_TRUSTED_PROXIES       | Your reverse proxy IP, default value will cover all reverse proxies with private IPs                   |   Default: `private_ranges`, can be an IP address. Some examples here https://symfony.com/doc/current/deployment/proxies.html                                             |
+| SYMFONY_TRUSTED_HEADERS       | Headers forwarded by your reverse proxy, default values should cover most cases              | Default : `forwarded,x-forwarded-for,x-forwarded-host,x-forwarded-proto,x-forwarded-port,x-forwarded-prefix`                                             |
 
 ## Misc
 | Name                | Description                                  | Remarks                                                |
@@ -30,8 +36,6 @@ Otherwise, they are to be set in your .env.local file
 | PHP_MEMORY_LIMIT    | Max RAM allowed for PHP, default should be plenty                  | Defaults to 512M                                       |
 | UPLOAD_MAX_FILESIZE | Max file size for uploads                    | Defaults to 20M                                        |
 | HTTPS_ENABLED       | If your instance uses https                  | `0` or `1`                                             |
-| SYMFONY_TRUSTED_PROXIES       | Your reverse proxy IP, default value will cover all reverse proxies with private IPs                   |   Default: `private_ranges`, can be an IP address. Some examples here https://symfony.com/doc/current/deployment/proxies.html                                             |
-| SYMFONY_TRUSTED_HEADERS       | Headers forwarded by your reverse proxy, default values should cover most cases              | Default : `forwarded,x-forwarded-for,x-forwarded-host,x-forwarded-proto,x-forwarded-port,x-forwarded-prefix`                                             |
 
 
 ## FrankenPHP
