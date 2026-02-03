@@ -34,6 +34,7 @@
     - `DB_NAME` -> your database name
     - `DB_VERSION` -> your postgres server version (ex: 10.3)    
     - `PHP_TZ` -> Your timezone (ex: Europe/Paris)
+    - APP_RUNTIME="Symfony\Component\Runtime\SymfonyRuntime"
 4. In the project root folder execute `composer install --no-dev --classmap-authoritative`
 5. Then `php bin/console doctrine:migrations:migrate`
 6. Dump translations for interface `php bin/console app:translations:dump`
