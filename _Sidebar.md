@@ -1,7 +1,6 @@
 * [Home](https://github.com/koillection/koillection/wiki)
 * [Installation](https://github.com/koillection/koillection/wiki/Installation)
     * [Docker (recommanded)](https://github.com/koillection/koillection/wiki/docker-installation)
-    * [Docker with FrankenPHP (experimental)](https://github.com/koillection/koillection/wiki/docker-with-frankenphp-installation)
     * [Manual](https://github.com/koillection/koillection/wiki/manual-installation)
 * [Updating](https://github.com/koillection/koillection/wiki/Updating)
 * [Configuration](https://github.com/koillection/koillection/wiki/Configuration)
