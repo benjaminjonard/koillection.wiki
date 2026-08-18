@@ -43,6 +43,8 @@ Otherwise, they are to be set in your .env.local file
 | Name        | Description                  | Remarks                                                       |
 |-------------|------------------------------|---------------------------------------------------------------|
 | FRANKENPHP_CONFIG      | Path to the public/index.php file | Defaults to `worker /app/public/public/index.php` if using docker |
-| FRANKENPHP_SERVER_NAME | Your domain                       | `exemple.com`, `localhost`, `:80`, defaults to `:80` if using docker                           |
+| FRANKENPHP_SERVER_NAME | Your domain                       | `exemple.com`, `localhost`, `:80`, defaults to `:80` if using docker                           
+| FRANKENPHP_WORKERS_NUMBER | Number of PHP workers                       | defaults to 1
+| FRANKENPHP_THREADS_NUMBER | Number of threads, must be strictly superior to FRANKENPHP_WORKERS_NUMBER                       | defaults to 2
 
  
