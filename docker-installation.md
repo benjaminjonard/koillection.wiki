@@ -70,10 +70,6 @@ UPLOAD_MAX_FILESIZE=20M
 PHP_MEMORY_LIMIT=512M
 PHP_TZ=Europe/Paris
 
-SYMFONY_TRUSTED_PROXIES=private_ranges
-SYMFONY_TRUSTED_HEADERS=forwarded,x-forwarded-for,x-forwarded-host,x-forwarded-proto,x-forwarded-port,x-forwarded-prefix
-
-
 ########################################################################################################
 #                                                API
 #
