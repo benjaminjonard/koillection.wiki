@@ -1,7 +1,6 @@
 * [Home](https://github.com/koillection/koillection/wiki)
 * [Installation](https://github.com/koillection/koillection/wiki/Installation)
     * [Docker (recommanded)](https://github.com/koillection/koillection/wiki/docker-installation)
-    * [Manual](https://github.com/koillection/koillection/wiki/manual-installation)
 * [Updating](https://github.com/koillection/koillection/wiki/Updating)
 * [Configuration](https://github.com/koillection/koillection/wiki/Configuration)
 * [Usage](https://github.com/koillection/koillection/wiki/Usage)
