@@ -1,7 +1,5 @@
-Page under construction
-
 A scraper builder is being implemented. For now it only provides some basic feature but it should still cover most usage.
-The scraper support HTML only (XML should work too, but require more tests). JSON scraping will come later for APIs once the HTML scraper is stable.
+The scraper supports HTML pages (XML should work too, but require more tests) and JSON APIs.
 
 :warning: Keep in mind that this feature is experimental, some bugs are expected.
 
@@ -40,6 +38,31 @@ Three types of data fields are supported for now :
  - List -> each xPath match will create a new list element
  - Country -> will try to match either the full country name or the alpha2 and alpha3 code based on [ISO 3166](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes)
 
+## JSON scrapers
+Use a JSON scraper when a website provides an API that returns JSON.
+
+1. Create a scraper and set **Content type** to `JSON`.
+2. Write the paths with [JMESPath](https://jmespath.org/tutorial.html) instead of xPath. Each expression must still be wrapped around `#`.
+3. When scraping, use the URL of the API, not the URL of the web page.
+
+Example with this API response:
+```json
+{"title": "Infestissumam", "year": 2013, "artists": [{"name": "Ghost B.C."}], "styles": ["Hard Rock", "Heavy Metal"], "images": [{"type": "primary", "uri": "https://example.com/cover.jpg"}]}
+```
+
+| Field | Path | Result |
+| --- | --- | --- |
+| Name | `#artists[0].name# - #title#` | `Ghost B.C. - Infestissumam` |
+| Image | `#images[?type=='primary'].uri \| [0]#` | `https://example.com/cover.jpg` |
+| Text | `#year#` | `2013` |
+| List | `#styles#` | `Hard Rock` and `Heavy Metal` as 2 list elements |
+
+Good to know:
+ - When an expression returns several values, a Text field joins them with commas and a List field creates one element per value.
+ - Several expressions in the same path are combined value by value: `#tracklist[*].position# - #tracklist[*].title#` gives `A1 - Infestissumam`, `A2 - Per Aspera Ad Inferi`...
+ - If the API requires a key or a specific User-Agent, add it in **Custom headers**. Custom headers are not included when exporting a scraper.
+ - You can also upload a JSON file instead of using a URL.
+
 ## Usage example
 
 On the Item or Collection create form, click on the scrap button. Choose the scraper you want to use and the URL to be scrapped.
@@ -63,7 +86,7 @@ Here is two scraper I've been using as exemple (save them in a json file each) :
 ```
 
 #### Discogs (release, using the official API)
-Use the API URL of the release, for example `https://api.discogs.com/releases/249504` for `https://www.discogs.com/release/249504`.
+Use the API URL of the release, for example `https://api.discogs.com/releases/4481012` for `https://www.discogs.com/release/4481012-Ghost-BC-Infestissumam`.
 ```
 {"name":"Discogs - release (API)","namePath":"#join(', ', artists[*].name)# - #title#","imagePath":"#images[?type=='primary'].uri | [0]#","urlPattern":"https:\/\/api.discogs.com\/releases\/","contentType":"json","dataPaths":[{"name":"Year","path":"#year#","type":"text","position":1},{"name":"Country","path":"#country#","type":"text","position":2},{"name":"Genres","path":"#genres#","type":"list","position":3},{"name":"Styles","path":"#styles#","type":"list","position":4},{"name":"Label","path":"#labels[0].name#","type":"text","position":5},{"name":"Tracks","path":"#tracklist[*].position# - #tracklist[*].title# - #tracklist[*].duration#","type":"list","position":6}]}
 ```
