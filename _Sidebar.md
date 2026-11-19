@@ -14,6 +14,7 @@
     * [Loans](https://github.com/koillection/koillection/wiki/Loans)
     * [Visibility](https://github.com/koillection/koillection/wiki/Visibility) 
     * [Scraping](https://github.com/koillection/koillection/wiki/Scraping) 
+    * [Imports](https://github.com/benjaminjonard/koillection/wiki/Imports)
     * [Metrics](https://github.com/koillection/koillection/wiki/Metrics) 
 * [API](https://github.com/koillection/koillection/wiki/API)
 * [FAQ](https://github.com/koillection/koillection/wiki/FAQ)
