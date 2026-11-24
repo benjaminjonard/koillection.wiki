@@ -18,14 +18,13 @@ services:
         env_file:
             - .env
         depends_on:
-            - db
+            - postgres
         volumes:
             - ./volumes/koillection/uploads:/uploads
 
-    # Database : choose one of the following
-    db:
+   postgres:
         image: postgres:16
-        container_name: db
+        container_name: postgres
         restart: unless-stopped
         env_file:
             - .env
@@ -35,16 +34,6 @@ services:
             - POSTGRES_PASSWORD=${DB_PASSWORD}
         volumes:
             - "./volumes/postgresql:/var/lib/postgresql/data"
-
-    #db:
-    #    image: mysql:latest
-    #    container_name: db       
-    #    restart: unless-stopped 
-    #    environment:
-    #        - MYSQL_DATABASE=${DB_NAME}
-    #        - MYSQL_ROOT_PASSWORD=${DB_PASSWORD}
-    #    volumes:
-    #        - "./docker/volumes/mysql:/var/lib/mysql"
 ```
 
 ####  Step 2 -> Create a `.env` file
@@ -89,7 +78,7 @@ JWT_PUBLIC_KEY=%kernel.project_dir%/config/jwt/public.pem
 
 DB_DRIVER=pdo_pgsql
 DB_NAME=koillection
-DB_HOST=db
+DB_HOST=postgres
 DB_PORT=5432
 DB_USER=koillection
 DB_PASSWORD=change_me!
