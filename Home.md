@@ -16,5 +16,4 @@ Some scraping capabilities are currently being implemented
 - Dark mode
 - English, French and Spanish available
 - PWA compatible
-- Supports Mysql, PostgreSQL and MariaDB (since 1.3.15 for MariaDB)
 - REST API
