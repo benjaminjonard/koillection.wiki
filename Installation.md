@@ -45,14 +45,13 @@ services:
 # APP_DEBUG=1 displays detailed error message
 #
 # APP_SECRET is a random string used for security, you can use for example openssl rand -base64 21
-# APP_SECRET is automatically generated when using Docker
 #
 # PHP_TZ, see possible values here https://www.w3schools.com/php/php_ref_timezones.asp
 ########################################################################################################
 
 APP_DEBUG=0
 APP_ENV=prod
-#APP_SECRET=
+APP_SECRET=change_me!
 
 HTTPS_ENABLED=1
 UPLOAD_MAX_FILESIZE=20M
@@ -64,13 +63,12 @@ PHP_TZ=Europe/Paris
 #
 #
 # JWT_PASSPHRASE is a random string used for security, you can use for example openssl rand -base64 21
-# JWT_PASSPHRASE is automatically generated when using Docker
 ########################################################################################################
 
 CORS_ALLOW_ORIGIN='^https?://(localhost|127\.0\.0\.1)(:[0-9]+)?$'
 JWT_SECRET_KEY=%kernel.project_dir%/config/jwt/private.pem
 JWT_PUBLIC_KEY=%kernel.project_dir%/config/jwt/public.pem
-#JWT_PASSPHRASE=
+JWT_PASSPHRASE=change_me!
 
 ########################################################################################################
 #                                                DATABASE
